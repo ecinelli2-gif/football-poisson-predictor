@@ -38,7 +38,7 @@ class PoissonPredictor:
         return -np.sum(home_log_lik + away_log_lik) + penalty
 
     def fit(self, df: pd.DataFrame):
-        """Cerca i valori per team_attack e team_defense per ogni team, che rappresentano la forza di una squadra, che massimizzano la probabilità di ottenre i risultati reali verificati, per farlo richiama ad ogni passo objective_function che calcola quanto con questi valori siano probabili i risultati reali """
+        """Search values for team_attack and team_defense for each team, which represent the strenght of a team, and which maximize the probabily to obtain the results that are actually happened, and in order to do it it recalls at every stage objective_function """
         """Fits the model by estimating Attack, Defense, and Home Advantage parameters via MLE."""
         self.teams = sorted(list(set(df['Home'].unique()).union(set(df['Away'].unique()))))
         self.team_to_idx = {team: i for i, team in enumerate(self.teams)}

@@ -36,8 +36,8 @@ where $\eta = 0.1$ shrinks team parameters toward `1.0` when sample sizes are sm
 
 1. Clone the repository and navigate to the project folder:
    ```bash
-   git clone <your-repo-url>
-   cd football_predictor
+   git clone https://github.com/ecinelli2-gif/football-poisson-predictor.git
+   cd football-poisson-predictor
 2. Install the dependencies:
    ```bash
    pip install -r requirements.txt
